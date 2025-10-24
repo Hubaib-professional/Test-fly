@@ -1,0 +1,44 @@
+
+
+.takeoff-btn {
+    background-color: #008CBA;
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sky {
+    position: absolute;
+    top: 50%;
+    left: -50px; /* Start off the button */
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Button text remains clickable */
+}
+
+.plane-icon {
+    font-size: 24px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: -40px; /* Start off the left side of the button */
+    transform: translateY(-50%) rotate(20deg);
+    animation: fly 4s linear infinite;
+}
+
+@keyframes fly {
+    0% {
+        transform: translateY(-50%) translateX(-40px) rotate(20deg);
+    }
+    100% {
+        transform: translateY(-60px) translateX(160px) rotate(20deg); /* Fly through button */
+    }
+}
